@@ -299,7 +299,46 @@ Links
 - Email: bk334@kent.ac.uk
 - Linkedin: https://www.linkedin.com/in/balpreet-dosanjh-7bb740318?utm_source=share_via&utm_content=profile&utm_medium=member_ios
 
+### Gurumehar Mander
 
+**BSc (Hons) Psychology**  
+*University of Kent* 
+
+Gurumehar Mander is currently a Research Assistant in the Martin Research Lab and a BSc (Hons) Psychology student at the University of Kent. She aims to deepen her understanding of how cognitive processes can be measured and enhanced in real world settings, particularly in areas such as mental health, human performance and digital health innovation. 
+ 
+She is presently assisting masters and PhD candidates with their research and is gaining hands-on-experience with advanced research methods such as EEG, fNIRS, virtual reality and non-invasive brain stimulation. 
+ 
+Mehar is also contributing to behavioural experiments and questionnaire based studies. 
+
+### Research Interests
+ 
+- Cognitive Neuroscience
+- Mental Health
+- Menstrual Cycle
+- AI Neuroethics
+- Neurofeedback and Neuroimaging
+- Non-invasive Brain Stimulation
+ 
+ 
+- **Email:** gm567@kent.ac.uk 
+
+### Yomna Eltayeb
+
+**BSc (Hons) Psychology with Clinical Psychology**  
+*University of Kent* 
+
+Yomna is research assistant at the Martin research lab, currently completing her placement year as part of her BSc in Psychology and clinical psychology. She aims to make valuable contributions to ongoing data collection occurring amongst lab members and researchers. She has gained valuable experience in various research methods including fNIRS, EEG and VR simulations, as well as non-invasive brain stimulation (tDCS). Yomna hopes to develop a deep understanding of the processes involved in analysing and interpreting data, as well as how this is applied to the field of mental healthcare and psychological interventions. Her broader academic interests lie in clinical psychology, cognitive neuroscience and the cross section between the two. 
+
+### Research Interests
+
+- Women's Mental Health
+- Cognitive Neuroscience
+- The role of culture in cognition
+- Impact of positive self talk on cognition and executive function
+- Clinical Psychology
+- Mental Health interventions
+
+- **Email:** yaae2@kent.ac.uk 
 
 
 
